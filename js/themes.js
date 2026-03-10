@@ -57,6 +57,9 @@ function changeTheme() {
             guywindow.style.setProperty("height","70%");
             guywindow.style.setProperty("filter","brightness(0.7)");
             break;
+        case "delfruit":
+            bg.style.setProperty("--background-image","url(\"images/delfruit_bg.png\")");
+            break;
         default:
             // we really shouldn't end up here
             themeSelect.value = "guyrock";
