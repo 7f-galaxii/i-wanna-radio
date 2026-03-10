@@ -16,11 +16,14 @@
 </head>
 
 <body>
+
     <div id="page-block" onclick="showPage()">
         <button id="entry" onclick="showPage()">Click to start radio.</button>
     </div>
-
-    <header id="app-header"></header>
+    <div id="bruhhh">
+            <div id="app-header"></div>
+            <div id="bgdiv"></div>
+    </div>
     <script async src="header.js"></script>
     
     <div class="main">
@@ -47,16 +50,13 @@
             </div>
         </div>
         <div class="box">
-            Choose a theme:
-            <select>
-                <option>Guy Rock (Default)</option>
-                <option>Kamilia 3</option>
-                <option>Metal Blocks</option>
-                <option>Metal Blocks (Miku)</option>
-                <option>Castle of The Guy</option>
-                <option>Bad Apple!!</option>
-                <hr>
-                <option>Dynamic Theme</option>
+            <label for="theme-selector">Choose a theme!</label>
+            <select id="theme-selector">
+                <option value="guyrock">Guy Rock</option>
+                <option value="k3">Kamilia 3</option>
+                <option value="metal">Metal Blocks</option>
+                <option value="miku">Metal Blocks (Miku)</option>
+                <option value="castle">Castle of The Guy</option>
             </select>
         </div>
         <div class="box" style="text-align: center">

@@ -1,22 +1,44 @@
 @import url('https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Figtree:ital,wght@0,300..900;1,300..900&display=swap');
 
+:root {
+    --main-color: #483D8B;
+    --background-dim: #0000007f;
+    --secondary-color: #556699;
+    --secondary-color-bright: #7788bb;
+    --background-image: url("images/guytile.png");
+}
 * {
     padding: 0;
     margin: 0;
     box-sizing: border-box;
 }
 body {
-    --main-color: #483D8B;
-    --background-dim: #0000007f;
-    --secondary-color: #556699;
-    --secondary-color-bright: #7788bb;
-    --background-image: url("images/guytile.png");
-
+    overflow: hidden;
     background: linear-gradient( var(--background-dim), var(--background-dim) ), var(--background-image);
     font-family: "Figtree", sans-serif;
     color: var(--main-color);
 }
-header {
+#bgdiv {
+    pointer-events: none;
+    background: linear-gradient( var(--background-dim), var(--background-dim) ), var(--background-image);
+    z-index: -10000;
+    position: absolute;
+    width: 100vw;
+    height: stretch;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+@keyframes k3grid-movement {
+  0% {
+    background-position: 0 0;
+  }
+  100% {
+    background-position: 128px 128px;
+  }
+}
+
+#app-header {
     background: linear-gradient(#fdfdfddd, #fdfdfddd), url("images/bg-texture.png");
     margin: auto;
     padding: 8px 0;
@@ -29,7 +51,7 @@ header {
     box-shadow: 0 7px 5px rgba(0, 0, 0, 0.5);
 }
 
-header h1 {
+#app-header h1 {
     font-weight: 700;
 }
 
